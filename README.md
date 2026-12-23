@@ -1,5 +1,7 @@
 # Лабиринт: Оно уже рядом
 
+**Source repository:** https://github.com/JaM-Quests/horror-maze
+
 A Russian-language, first-person survival horror maze with an original fictional creature (Object 07). No exit, no combat, no gore. Random maze generation, pursuit AI, sprint stamina, procedural visuals and synthesized sound. No external dependencies or network calls.
 
 ## Run
